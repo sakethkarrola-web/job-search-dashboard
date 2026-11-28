@@ -1,8 +1,34 @@
 {
-  "generatedAt": "2026-11-28T07:25:44.259Z",
+  "generatedAt": "2026-11-28T19:51:49.906Z",
   "freshnessWindowHours": 48,
-  "totalFound": 4,
+  "totalFound": 3,
   "jobs": [
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "Account Manager II",
+      "company": "HighLevel",
+      "location": "US Only",
+      "postedDate": "2026-11-27T09:00:38+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    },
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "Demo Specialist I",
+      "company": "HighLevel",
+      "location": "US Only",
+      "postedDate": "2026-11-27T10:00:31+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    },
     {
       "candidate": "John Mitchell",
       "techStack": "Java/Spring Boot",
@@ -14,45 +40,6 @@
       "postedDate": "2026-11-27T00:40:38+00:00",
       "source": "RemoteOK (public feed)",
       "link": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 70,
-      "likelyContract": false,
-      "title": "Sr Dynamics 365 App Developer (remote)",
-      "company": "Protective Life",
-      "location": "US Only",
-      "postedDate": "2026-11-26T10:40:21+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Content Engineer, Developer Documentation",
-      "company": "LiveKit",
-      "location": "US Only",
-      "postedDate": "2026-11-26T11:40:12+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Enterprise Sales Engineer - Germany",
-      "company": "Datadog",
-      "location": "Europe",
-      "postedDate": "2026-11-26T11:20:12+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
       "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
     }
   ]
