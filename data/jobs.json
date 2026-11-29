@@ -1,33 +1,6 @@
 {
-  "generatedAt": "2026-11-29T06:57:34.609Z",
+  "generatedAt": "2026-11-29T20:19:10.267Z",
   "freshnessWindowHours": 48,
-  "totalFound": 2,
-  "jobs": [
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Account Manager II",
-      "company": "HighLevel",
-      "location": "US Only",
-      "postedDate": "2026-11-27T09:00:38+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Demo Specialist I",
-      "company": "HighLevel",
-      "location": "US Only",
-      "postedDate": "2026-11-27T10:00:31+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    }
-  ]
+  "totalFound": 0,
+  "jobs": []
 }
