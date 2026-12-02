@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-01T01:42:13.854Z",
+  "generatedAt": "2026-12-02T01:56:41.097Z",
   "freshnessWindowHours": 48,
-  "totalFound": 1,
-  "jobs": [
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Principal Backend Architect â Rust & Distributed Systems",
-      "company": "Travoom",
-      "location": "US Only",
-      "postedDate": "2026-11-29T02:00:51+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    }
-  ]
+  "totalFound": 0,
+  "jobs": []
 }
