@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-02T01:56:41.097Z",
+  "generatedAt": "2026-12-03T06:52:50.135Z",
   "freshnessWindowHours": 48,
-  "totalFound": 0,
-  "jobs": []
+  "totalFound": 2,
+  "jobs": [
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 95,
+      "likelyContract": true,
+      "title": "Senior Full Stack Software Engineer â Java & GCP",
+      "company": "Ontrac Solutions",
+      "location": "US Only",
+      "postedDate": "2026-12-02T05:00:59+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "note": "Contract/C2C language detected in listing text."
+    },
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "Staff Data Scientist - Core Revenue Retention",
+      "company": "HighLevel",
+      "location": "US Only",
+      "postedDate": "2026-12-01T08:20:40+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    }
+  ]
 }
