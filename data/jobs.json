@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-03T06:52:50.135Z",
+  "generatedAt": "2026-12-04T07:42:15.150Z",
   "freshnessWindowHours": 48,
   "totalFound": 2,
   "jobs": [
     {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 95,
-      "likelyContract": true,
-      "title": "Senior Full Stack Software Engineer â Java & GCP",
-      "company": "Ontrac Solutions",
-      "location": "US Only",
-      "postedDate": "2026-12-02T05:00:59+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-      "note": "Contract/C2C language detected in listing text."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
+      "candidate": "Saketh Karrola",
+      "techStack": "Dynamics NAV/BC",
       "matchScore": 55,
       "likelyContract": false,
-      "title": "Staff Data Scientist - Core Revenue Retention",
-      "company": "HighLevel",
-      "location": "US Only",
-      "postedDate": "2026-12-01T08:20:40+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
+      "title": "D365 Business Central Consultant II",
+      "company": "Wipfli Advisory LLC",
+      "location": "West Milwaukee, Milwaukee County",
+      "postedDate": "2026-12-03T08:37:03Z",
+      "source": "Adzuna (official API)",
+      "link": "https://www.adzuna.com/land/ad/5988093670?se=KhkSObbv8RGj_rDLpASndw&utm_medium=api&utm_source=99358f78&v=21263D18FF0C4692ACE647A69EE8F42790F4D029",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    },
+    {
+      "candidate": "Saketh Karrola",
+      "techStack": "Dynamics NAV/BC",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "Senior D365 Business Central Consultant",
+      "company": "Wipfli Advisory LLC",
+      "location": "West Milwaukee, Milwaukee County",
+      "postedDate": "2026-12-03T08:37:03Z",
+      "source": "Adzuna (official API)",
+      "link": "https://www.adzuna.com/land/ad/5988093621?se=KhkSObbv8RGj_rDLpASndw&utm_medium=api&utm_source=99358f78&v=BE162751CD74D43D7A96593226FFA8D3DE4EFDD2",
       "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
     }
   ]
