@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-06T07:01:57.860Z",
+  "generatedAt": "2026-12-06T20:16:16.918Z",
   "freshnessWindowHours": 48,
   "totalFound": 1,
   "jobs": [
     {
-      "candidate": "Saketh Karrola",
-      "techStack": "Dynamics NAV/BC",
-      "matchScore": 55,
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 70,
       "likelyContract": false,
-      "title": "Business Central Developer",
-      "company": "Intellect IT",
-      "location": "US",
-      "postedDate": "2026-12-04T15:15:48Z",
-      "source": "Adzuna (official API)",
-      "link": "https://www.adzuna.com/details/5989972464?utm_medium=api&utm_source=99358f78",
+      "title": "Senior Back-End Java Engineer (CX domain)",
+      "company": "Miratech",
+      "location": "Canada Only",
+      "postedDate": "2026-12-05T12:20:04+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
       "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
     }
   ]
