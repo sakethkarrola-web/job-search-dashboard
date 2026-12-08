@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-08T01:45:18.353Z",
+  "generatedAt": "2026-12-08T18:00:42.866Z",
   "freshnessWindowHours": 48,
-  "totalFound": 1,
-  "jobs": [
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Staff DevOps Engineer",
-      "company": "ProphetX",
-      "location": "US Only",
-      "postedDate": "2026-12-06T14:20:09+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    }
-  ]
+  "totalFound": 0,
+  "jobs": []
 }
