@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-07T07:39:44.952Z",
+  "generatedAt": "2026-12-08T01:45:18.353Z",
   "freshnessWindowHours": 48,
   "totalFound": 1,
   "jobs": [
     {
       "candidate": "John Mitchell",
       "techStack": "Java/Spring Boot",
-      "matchScore": 70,
+      "matchScore": 55,
       "likelyContract": false,
-      "title": "Senior Back-End Java Engineer (CX domain)",
-      "company": "Miratech",
-      "location": "Canada Only",
-      "postedDate": "2026-12-05T12:20:04+00:00",
+      "title": "Staff DevOps Engineer",
+      "company": "ProphetX",
+      "location": "US Only",
+      "postedDate": "2026-12-06T14:20:09+00:00",
       "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
       "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
     }
   ]
