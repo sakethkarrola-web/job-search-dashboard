@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-10T02:47:11.697Z",
+  "generatedAt": "2026-12-10T22:19:29.353Z",
   "freshnessWindowHours": 48,
-  "totalFound": 0,
-  "jobs": []
+  "totalFound": 2,
+  "jobs": [
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 95,
+      "likelyContract": true,
+      "title": "Java Backend Developer - Irving, TX - (USC)",
+      "company": "GState Consulting LLC",
+      "location": "Irving, Dallas",
+      "postedDate": "2026-12-10T11:37:37Z",
+      "source": "Adzuna (official API)",
+      "link": "https://www.adzuna.com/land/ad/5998054097?se=iCyZw-f08RGmH6XbWICmJQ&utm_medium=api&utm_source=99358f78&v=06C9830954918AC3D668F3FC76A8188C97C3F9FB",
+      "note": "Contract/C2C language detected in listing text."
+    },
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "Senior Product Engineer",
+      "company": "Shortcut",
+      "location": "US Only",
+      "postedDate": "2026-12-09T17:40:18+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    }
+  ]
 }
