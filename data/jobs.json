@@ -1,8 +1,21 @@
 {
-  "generatedAt": "2026-12-18T12:25:02.310Z",
+  "generatedAt": "2026-12-18T21:48:30.843Z",
   "freshnessWindowHours": 48,
-  "totalFound": 5,
+  "totalFound": 6,
   "jobs": [
+    {
+      "candidate": "Saketh Karrola",
+      "techStack": "Dynamics NAV/BC",
+      "matchScore": 70,
+      "likelyContract": false,
+      "title": "Systems Analyst",
+      "company": "Lincoln Industries",
+      "location": "Lincoln, Lancaster County",
+      "postedDate": "2026-12-18T08:50:53Z",
+      "source": "Adzuna (official API)",
+      "link": "https://www.adzuna.com/details/6009793148?utm_medium=api&utm_source=99358f78",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    },
     {
       "candidate": "John Mitchell",
       "techStack": "Java/Spring Boot",
