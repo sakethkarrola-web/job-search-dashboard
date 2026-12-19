@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T04:48:49.549Z",
+  "generatedAt": "2026-12-19T11:48:03.732Z",
   "freshnessWindowHours": 48,
-  "totalFound": 6,
+  "totalFound": 1,
   "jobs": [
     {
       "candidate": "Saketh Karrola",
@@ -14,71 +14,6 @@
       "postedDate": "2026-12-18T08:50:53Z",
       "source": "Adzuna (official API)",
       "link": "https://www.adzuna.com/details/6009793148?utm_medium=api&utm_source=99358f78",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Senior Teamcenter Application Support Engineer",
-      "company": "Unisys",
-      "location": "US Only",
-      "postedDate": "2026-12-17T10:40:07+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Applications Support Analyst",
-      "company": "Thomson Reuters",
-      "location": "US Only",
-      "postedDate": "2026-12-17T10:00:07+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 75,
-      "likelyContract": true,
-      "title": "SDE II Frontend (Contract)",
-      "company": "Netomi",
-      "location": "Canada Only",
-      "postedDate": "2026-12-17T06:40:06+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "note": "Contract/C2C language detected in listing text."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Senior Software Engineer (UI/UX)",
-      "company": "FinStrat Management",
-      "location": "Asia",
-      "postedDate": "2026-12-17T05:20:06+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    },
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 55,
-      "likelyContract": false,
-      "title": "Senior Frontend Engineer (React",
-      "company": "FinStrat Management",
-      "location": "Latin America",
-      "postedDate": "2026-12-17T05:00:08+00:00",
-      "source": "RemoteOK (public feed)",
-      "link": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
       "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
     }
   ]
