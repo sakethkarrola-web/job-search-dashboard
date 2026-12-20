@@ -1,19 +1,32 @@
 {
-  "generatedAt": "2026-12-20T04:38:30.398Z",
+  "generatedAt": "2026-12-20T11:55:04.057Z",
   "freshnessWindowHours": 48,
-  "totalFound": 1,
+  "totalFound": 2,
   "jobs": [
     {
       "candidate": "Saketh Karrola",
       "techStack": "Dynamics NAV/BC",
-      "matchScore": 70,
-      "likelyContract": false,
-      "title": "Systems Analyst",
-      "company": "Lincoln Industries",
-      "location": "Lincoln, Lancaster County",
-      "postedDate": "2026-12-18T08:50:53Z",
+      "matchScore": 75,
+      "likelyContract": true,
+      "title": "Business Central Functions Lead",
+      "company": "Sony",
+      "location": "Nashville, Davidson County",
+      "postedDate": "2026-12-20T04:36:55Z",
       "source": "Adzuna (official API)",
-      "link": "https://www.adzuna.com/details/6009793148?utm_medium=api&utm_source=99358f78",
+      "link": "https://www.adzuna.com/details/6012144016?utm_medium=api&utm_source=99358f78",
+      "note": "Contract/C2C language detected in listing text."
+    },
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "People Operations Lead",
+      "company": "HighLevel",
+      "location": "US Only",
+      "postedDate": "2026-12-19T08:20:07+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
       "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
     }
   ]
