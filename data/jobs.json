@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-24T22:41:41.208Z",
+  "generatedAt": "2026-12-25T05:36:02.622Z",
   "freshnessWindowHours": 48,
-  "totalFound": 1,
-  "jobs": [
-    {
-      "candidate": "John Mitchell",
-      "techStack": "Java/Spring Boot",
-      "matchScore": 85,
-      "likelyContract": false,
-      "title": "Senior Full Stack Engineer- Java, Spring Boot, Kafka, Oracle",
-      "company": "Fidelity",
-      "location": "Merrimack, Hillsborough County",
-      "postedDate": "2026-12-23T00:20:53Z",
-      "source": "Adzuna (official API)",
-      "link": "https://www.adzuna.com/details/6017860491?utm_medium=api&utm_source=99358f78",
-      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
-    }
-  ]
+  "totalFound": 0,
+  "jobs": []
 }
