@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-26T21:37:35.087Z",
+  "generatedAt": "2026-12-27T05:20:36.462Z",
   "freshnessWindowHours": 48,
-  "totalFound": 0,
-  "jobs": []
+  "totalFound": 1,
+  "jobs": [
+    {
+      "candidate": "John Mitchell",
+      "techStack": "Java/Spring Boot",
+      "matchScore": 55,
+      "likelyContract": false,
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "postedDate": "2026-12-26T00:00:04+00:00",
+      "source": "RemoteOK (public feed)",
+      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "note": "Employment type not explicitly stated as contract in the listing text - verify before treating as C2C."
+    }
+  ]
 }
